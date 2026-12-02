@@ -1,0 +1,12 @@
+{
+  "name": "vimeo-link",
+  "private": true,
+  "type": "module",
+  "description": "Web component that makes a time link seek the Vimeo player embedded on the same page. Tests: node --test",
+  "scripts": {
+    "test": "node --test vimeo-link.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

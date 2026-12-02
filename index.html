@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vimeo Link</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        line-height: 1.5;
+        max-width: 44rem;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        color: #1f2933;
+        background: #fff;
+      }
+      pre {
+        background: #f3f4f6;
+        padding: 0.75rem 1rem;
+        border-radius: 6px;
+        overflow-x: auto;
+      }
+      code {
+        font-family: ui-monospace, monospace;
+        font-size: 0.9em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Vimeo Link</h1>
+    <p>
+      A web component that makes a time link seek the Vimeo player embedded on
+      the same page.
+    </p>
+
+    <h2>Installation</h2>
+    <p>Add the script to your page:</p>
+    <pre><code>&lt;script src="<span class="host-url"></span>/vimeo-link.js"&gt;&lt;/script&gt;</code></pre>
+
+    <h2>Usage</h2>
+    <p>Wrap a link to the video that carries a time:</p>
+    <pre><code>&lt;vimeo-link&gt;&lt;a href="https://vimeo.com/1251374255/8718b6df53#t=167s"&gt;2:47&lt;/a&gt;&lt;/vimeo-link&gt;</code></pre>
+    <p>
+      A click moves the page's embedded player for that video to 2:47, plays it
+      and scrolls it into view. The link opens Vimeo as usual when the page has
+      no player for that video.
+    </p>
+
+    <script>
+      for (const span of document.querySelectorAll(".host-url"))
+        span.textContent = location.origin;
+    </script>
+  </body>
+</html>
